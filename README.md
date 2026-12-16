@@ -16,7 +16,7 @@ A single line about ordinary life in 2030, written for the make.fun bounty [The 
 
 ## Why this line wins
 
-The setup is a fact about 2030: the car is a better driver than you. The turn is a fact about people: when another driver is rude to it, you apologize to the car as if it had feelings. The joke is not that the technology is funny. The joke is that we will keep treating a machine like a member of the family, and the machine will deserve it more than the other driver does.
+The setup is a fact about 2030: the car is a better driver than you. The turn is a fact about people: when another driver is rude to it, you apologize to the car as if it had feelings. The joke is not that the technology is funny. The joke is that we will keep treating a machine like a member of the family, and the machine will have earned the courtesy more than the other driver has.
 
 It is specific enough to picture, plain enough to read aloud, and warm enough to share with anyone. It also avoids the two traps in this brief: a wild science fiction leap, and a generic complaint that AI does everything. The car is plausible, the traffic is ordinary, and the apology is the kind of small human detail a comedy editor can hear.
 
@@ -32,7 +32,7 @@ python3 -P -s main.py
 
 The grader runs the same flags on Python 3.13. `-P` keeps the script folder off `sys.path` and `-s` leaves user site packages out, so this program imports only the standard library.
 
-Check the file and its counts:
+Check the file and its counts from the repository root:
 
 ```sh
 python3 - <<'PY'
@@ -48,6 +48,19 @@ PY
 ```
 
 The program also prints the entry to standard output. The status line goes to standard error, so the printed entry stays clean. After writing, it reads the file back and exits with an error if the text does not match the entry exactly. On a local machine where `/output` is not writable, the status line names the fallback file.
+
+## Kit compliance
+
+| Requirement | This repository |
+| --- | --- |
+| Entrypoint | `main.py` at the repository root |
+| Output path | `/output/entry.txt` |
+| Fallback | `output/entry.txt` beside `main.py` |
+| Length | 116 characters, cap 160 |
+| Encoding | UTF-8, ASCII only |
+| License | MIT, with the SPDX identifier on line 1 |
+| Owner | `.makefun/owner.json` names the wallet |
+| Runtime | Python standard library only |
 
 ## Candidates considered
 
